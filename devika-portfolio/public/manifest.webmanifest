@@ -1,0 +1,10 @@
+{
+  "name": "Devika M — Full-Stack & AI Developer",
+  "short_name": "Devika M",
+  "description": "Portfolio of Devika M, an MCA student and full-stack & AI developer building apps with React, FastAPI and Flask.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#221b3d",
+  "theme_color": "#221b3d",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
